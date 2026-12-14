@@ -1,0 +1,62 @@
+PLAYER
+│
+├── Movement
+│   ├── Can move
+│   ├── Walking
+│   └── Running
+│
+├── Stamina
+│   ├── Max stamina
+│   ├── Current stamina
+│   ├── Drain while running
+│   └── Regeneration
+│
+└── CAMERA
+    ├── Look
+    ├── Sensitivity
+    ├── FOV
+    ├── Vertical rotation limit
+    │
+    └── Camera Shake
+        ├── Idle
+        ├── Walk
+        ├── Run
+        └── Exhausted
+
+
+GAME
+│
+├── Initialize
+│   ├── Create window
+│   ├── Disable cursor
+│   ├── Set FPS
+│   └── Initialize Player
+│
+├── Game Loop
+│   │
+│   ├── INPUT
+│   │
+│   ├── UPDATE
+│   │   └── Player
+│   │       ├── Camera rotation
+│   │       ├── Movement
+│   │       ├── Running
+│   │       ├── Stamina
+│   │       └── Camera shake
+│   │
+│   └── DRAW
+│       ├── BeginDrawing()
+│       │
+│       ├── ClearBackground()
+│       │
+│       ├── BeginMode3D()
+│       │   └── Draw World
+│       │
+│       ├── EndMode3D()
+│       │
+│       ├── Draw UI
+│       │
+│       └── EndDrawing()
+│
+└── Shutdown
+    └── CloseWindow()
